@@ -1,0 +1,6 @@
+Bank log start
+CREATE 1 niroop 1000.00
+CREATE 2 sujan 2500.00
+CREATE 3 karthikeya 400.00
+CREATE 4 vaishu 6000.00
+DEPOSIT 3 3000.00 -> 3400.00
